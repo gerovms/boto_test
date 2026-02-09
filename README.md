@@ -4,7 +4,7 @@
 
 ```bash
 python -m venv venv
-. venv\Scripts\activate
+. venv/Scripts/activate
 python -m pip install -U pip
 pip install ".[test]"
 ```
